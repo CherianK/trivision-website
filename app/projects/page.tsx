@@ -19,9 +19,9 @@ export default function ProjectsPage() {
         eyebrow={projectsPage.hero.eyebrow}
         title={projectsPage.hero.title}
         description={projectsPage.hero.description}
-        mediaSrc="/media/Work-site.png"
-        mediaAlt="Electrical infrastructure work site"
-        mediaClassName="object-cover object-[62%_center] opacity-38"
+        mediaSrc="/media/Picture 7.png"
+        mediaAlt="Installed generator enclosure at a project site"
+        mediaClassName="object-cover object-center opacity-34"
         items={projectsPage.hero.items}
       />
 

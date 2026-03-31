@@ -14,10 +14,10 @@ export function SectionHeading({
   return (
     <div className={className}>
       <p className="section-kicker">{eyebrow}</p>
-      <h2 className="mt-5 max-w-3xl text-3xl leading-[1] text-white md:text-4xl lg:text-[3.6rem]">
+      <h2 className="mt-4 max-w-3xl text-3xl leading-[1] text-white md:text-4xl lg:text-[3.6rem]">
         {title}
       </h2>
-      <p className="section-copy mt-6 max-w-2xl text-base leading-8 md:text-lg">
+      <p className="section-copy mt-5 max-w-2xl text-base leading-8 md:text-lg">
         {description}
       </p>
     </div>

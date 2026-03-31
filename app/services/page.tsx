@@ -61,11 +61,11 @@ export default function ServicesPage() {
         <div className="site-frame grid gap-16 py-20 md:py-28 lg:grid-cols-[1.02fr_0.98fr] lg:items-start">
           <div className="image-plane min-h-[470px] rounded-[32px]">
             <Image
-              src="/media/Picture 11.png"
-              alt="Civil enabling and field execution for electrical installation"
+              src="/media/cable-trench.jpg"
+              alt="Cable trench and civil enabling works for electrical infrastructure"
               fill
               sizes="(min-width: 1024px) 52vw, 100vw"
-              className="object-cover object-[58%_center] opacity-92"
+              className="object-cover object-center opacity-92"
             />
             <div className="relative z-[2] flex min-h-[470px] flex-col justify-end p-7 md:p-10">
               <p className="section-kicker">{servicesPage.delivery.imageEyebrow}</p>

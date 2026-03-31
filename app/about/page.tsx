@@ -15,9 +15,9 @@ export default function AboutPage() {
         eyebrow={aboutPage.hero.eyebrow}
         title={aboutPage.hero.title}
         description={aboutPage.hero.description}
-        mediaSrc="/media/ER-room.jpg"
-        mediaAlt="Electrical room and controlled technical environment"
-        mediaClassName="object-cover object-center opacity-36"
+        mediaSrc="/media/Data-center-back.jpg"
+        mediaAlt="Technical infrastructure environment"
+        mediaClassName="object-cover object-[60%_center] opacity-34"
         items={aboutPage.hero.items}
       />
 
@@ -48,11 +48,11 @@ export default function AboutPage() {
         <div className="site-frame grid gap-12 py-20 md:py-28 lg:grid-cols-[1fr_1fr] lg:items-start">
           <div className="image-plane min-h-[430px] rounded-[32px]">
             <Image
-              src="/media/Picture 9.png"
-              alt="Tri Vision technician working on electrical equipment"
+              src="/media/Picture 14.png"
+              alt="Completed generator enclosure installation beside a commercial facility"
               fill
               sizes="(min-width: 1024px) 48vw, 100vw"
-              className="object-cover object-[56%_center] opacity-92"
+              className="object-cover object-center opacity-92"
             />
             <div className="relative z-[2] flex min-h-[430px] flex-col justify-end p-7 md:p-10">
               <p className="section-kicker">Operating Character</p>

@@ -32,13 +32,13 @@ export default function HomePage() {
       <HomeHero />
 
       <section className="editorial-light">
-        <div className="site-frame grid gap-12 py-20 md:py-24 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
+        <div className="site-frame grid gap-12 py-24 md:py-28 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
           <div className="max-w-xl">
             <p className="section-kicker">{homeEditorialIntro.eyebrow}</p>
-            <h2 className="mt-5 text-4xl leading-[0.96] text-[#101820] md:text-6xl">
+            <h2 className="mt-4 text-4xl leading-[0.96] text-[#101820] md:text-6xl">
               {homeEditorialIntro.title}
             </h2>
-            <p className="mt-6 max-w-lg text-base leading-8 text-[#233344]/78 md:text-lg">
+            <p className="mt-5 max-w-lg text-base leading-8 text-[#233344]/78 md:text-lg">
               {homeEditorialIntro.description}
             </p>
             <p className="mt-8 max-w-md border-t border-[#101820]/14 pt-5 text-sm leading-7 text-[#233344]/68">
@@ -68,12 +68,12 @@ export default function HomePage() {
       </section>
 
       <section className="bg-[#05090e]">
-        <div className="site-frame grid gap-14 py-20 md:py-28 lg:grid-cols-[0.98fr_1.02fr] lg:items-start">
+        <div className="site-frame grid gap-14 py-24 md:py-32 lg:grid-cols-[0.98fr_1.02fr] lg:items-start">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <div className="image-plane min-h-[560px] rounded-[38px]">
               <Image
-                src="/media/ER-room.jpg"
-                alt="Electrical room and switchgear environment"
+                src="/media/Picture 10.png"
+                alt="Electrical room and panel installation environment"
                 fill
                 sizes="(min-width: 1024px) 48vw, 100vw"
                 className="object-cover object-center"
@@ -89,10 +89,10 @@ export default function HomePage() {
 
           <div className="lg:pt-8">
             <p className="section-kicker">{homeCapabilityStory.eyebrow}</p>
-            <h2 className="mt-5 max-w-3xl text-4xl leading-[0.98] text-white md:text-6xl">
+            <h2 className="mt-4 max-w-3xl text-4xl leading-[0.98] text-white md:text-6xl">
               {homeCapabilityStory.title}
             </h2>
-            <p className="section-copy mt-6 max-w-2xl text-base leading-8 md:text-lg">
+            <p className="section-copy mt-5 max-w-2xl text-base leading-8 md:text-lg">
               {homeCapabilityStory.description}
             </p>
 
@@ -131,31 +131,32 @@ export default function HomePage() {
       </section>
 
       <section className="bg-[#15212b] text-white">
-        <div className="site-frame grid gap-12 py-20 md:py-24 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
+        <div className="site-frame grid gap-12 py-24 md:py-28 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
           <div>
             <p className="section-kicker">{homeOperationsIntro.eyebrow}</p>
-            <h2 className="mt-5 max-w-xl text-4xl leading-[0.98] text-white md:text-5xl">
+            <h2 className="mt-4 max-w-xl text-4xl leading-[0.98] text-white md:text-5xl">
               {homeOperationsIntro.title}
             </h2>
-            <p className="mt-6 max-w-xl text-base leading-8 text-cloud/72 md:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-8 text-cloud/72 md:text-lg">
               {homeOperationsIntro.description}
             </p>
 
-            <div className="soft-panel relative mt-10 overflow-hidden rounded-[30px] border border-white/10 p-6 md:p-8">
-              <div className="absolute inset-y-0 right-0 w-[48%] opacity-28">
+            <div className="soft-panel relative mt-10 overflow-hidden rounded-[30px] border border-white/10 p-6 md:min-h-[360px] md:p-8">
+              <div className="absolute inset-0">
                 <Image
-                  src="/media/Picture 11.png"
-                  alt="Civil enabling work for electrical installation"
+                  src="/media/Picture 15.png"
+                  alt="Ground preparation and civil support work for electrical installation"
                   fill
-                  sizes="(min-width: 768px) 24vw, 40vw"
-                  className="object-cover object-[78%_center]"
+                  sizes="(min-width: 1024px) 36vw, 100vw"
+                  className="object-cover object-center"
                 />
+                <div className="absolute inset-0 bg-[rgba(15,24,32,0.58)]" />
               </div>
-              <div className="relative max-w-sm">
+              <div className="relative z-[2] max-w-md">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.32em] text-stone">
                   Working Logic
                 </p>
-                <p className="mt-4 text-lg leading-8 text-cloud/86">
+                <p className="mt-4 text-lg leading-8 text-cloud/90">
                   {homeOperationsIntro.note}
                 </p>
               </div>
@@ -182,13 +183,13 @@ export default function HomePage() {
       </section>
 
       <section className="bg-[#06090e]">
-        <div className="site-frame py-20 md:py-28">
+        <div className="site-frame py-24 md:py-32">
           <div className="max-w-3xl">
             <p className="section-kicker">{homeExperienceIntro.eyebrow}</p>
-            <h2 className="mt-5 text-4xl leading-[0.98] text-white md:text-6xl">
+            <h2 className="mt-4 text-4xl leading-[0.98] text-white md:text-6xl">
               {homeExperienceIntro.title}
             </h2>
-            <p className="section-copy mt-6 max-w-2xl text-base leading-8 md:text-lg">
+            <p className="section-copy mt-5 max-w-2xl text-base leading-8 md:text-lg">
               {homeExperienceIntro.description}
             </p>
           </div>
@@ -215,7 +216,7 @@ export default function HomePage() {
                   </p>
                 </div>
 
-                <div className="bg-[#0b1118]/82 p-7 backdrop-blur md:p-10">
+                <div className="bg-[rgba(11,17,24,0.82)] p-7 md:p-10">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.32em] text-stone">
                     Selected Contexts
                   </p>
@@ -251,13 +252,13 @@ export default function HomePage() {
       </section>
 
       <section className="section-rule bg-[#070b10]">
-        <div className="site-frame grid gap-12 py-20 md:py-24 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+        <div className="site-frame grid gap-12 py-24 md:py-28 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
           <div>
             <p className="section-kicker">{homeSectorIntro.eyebrow}</p>
-            <h2 className="mt-5 max-w-2xl text-4xl leading-[0.98] text-white md:text-5xl">
+            <h2 className="mt-4 max-w-2xl text-4xl leading-[0.98] text-white md:text-5xl">
               {homeSectorIntro.title}
             </h2>
-            <p className="section-copy mt-6 max-w-2xl text-base leading-8 md:text-lg">
+            <p className="section-copy mt-5 max-w-2xl text-base leading-8 md:text-lg">
               {homeSectorIntro.description}
             </p>
 
@@ -274,11 +275,11 @@ export default function HomePage() {
 
             <div className="image-plane mt-10 min-h-[300px] rounded-[30px] md:min-h-[360px] lg:max-w-[34rem]">
               <Image
-                src="/media/Picture 9.png"
-                alt="Tri Vision technician working inside an electrical panel"
+                src="/media/Picture 8.png"
+                alt="Ground drilling and site preparation beside a project facility"
                 fill
                 sizes="(min-width: 1024px) 34rem, 100vw"
-                className="object-cover object-[52%_center]"
+                className="object-cover object-center"
               />
               <div className="relative z-[2] flex min-h-[300px] flex-col justify-end p-6 md:min-h-[360px] md:p-8">
                 <p className="section-kicker">On Site</p>
