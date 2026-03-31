@@ -1,7 +1,7 @@
-import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
 import { BrandLockup } from "@/components/brand-lockup";
 import { company, navLinks } from "@/data/site";
+import Link from "next/link";
 
 export function Footer() {
   return (
@@ -24,14 +24,14 @@ export function Footer() {
                 href={`mailto:${company.email}`}
                 className="inline-flex items-center justify-center rounded-full border border-stone/40 bg-stone px-6 py-3 text-sm font-semibold text-midnight transition hover:bg-[#d0af7b]"
               >
-                {company.email}
+                Email Tri Vision
               </a>
-              <Link
-                href="/contact"
+              <a
+                href={`tel:${company.phonePrimary.replace(/\s+/g, "")}`}
                 className="inline-flex items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:border-stone/50 hover:text-stone"
               >
-                Contact Tri Vision
-              </Link>
+                Call Us
+              </a>
             </div>
           </div>
 

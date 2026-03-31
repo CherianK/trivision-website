@@ -723,32 +723,12 @@ export const contactPage = {
   hero: {
     eyebrow: "Contact",
     title:
-      "Speak directly with Tri Vision about prequalification, electrical scope, or a live project requirement.",
+      "Commercial and technical contact for electrical and infrastructure projects.",
     description:
-      "Tri Vision's direct company details are available for commercial and technical discussions, whether the requirement is an early enquiry, a tender-stage package, or an active project opportunity.",
-    items: [
-      {
-        label: "Use this page for",
-        value:
-          "Prequalification, tender engagement, vendor registration, project introductions, and direct opportunity discussions.",
-      },
-      {
-        label: "Typical scope",
-        value:
-          "Power upgrades, ATS panels, backup generators, electrical rooms, MEP works, and authority-linked installation packages.",
-      },
-      {
-        label: "What helps most",
-        value:
-          "Project type, location, timeline, drawings, authority requirements, and any known shutdown or access constraints.",
-      },
-    ],
-  },
-  tracks: {
-    eyebrow: "Contact Routes",
-    title: "Start with the route that matches the requirement.",
-    description:
-      "Most enquiries fall into company introduction, procurement and registration, or direct project coordination. The route helps Tri Vision respond quickly and accurately.",
+      "Contact Tri Vision Engineering & Construction LLC for tenders, prequalification, project enquiries, and live electrical scope discussions across the UAE.",
+    scopeLabel: "Typical scope",
+    scope:
+      "Power upgrades, ATS and generator packages, electrical rooms, MEP works, and authority-linked installation packages.",
   },
   direct: {
     eyebrow: "Reach Tri Vision",
@@ -757,36 +737,4 @@ export const contactPage = {
     description:
       "Use the contacts below for prequalification, credential requests, electrical scope reviews, and project opportunities across the UAE.",
   },
-  checklist: {
-    eyebrow: "To Start Efficiently",
-    title: "A clear initial brief makes technical review faster and more useful.",
-    description:
-      "When available, share the points below so the first discussion can focus on the actual project conditions and required scope.",
-  },
 };
-
-export const contactTracks = [
-  {
-    title: "Capability and company introduction",
-    detail:
-      "Start here for company overview, technical fit, service scope, or a first introduction before a project package is defined.",
-  },
-  {
-    title: "Tender, vendor registration, and prequalification",
-    detail:
-      "Use this route for formal submissions, supplier onboarding, credential review, and procurement-stage enquiries.",
-  },
-  {
-    title: "Live project and coordination discussion",
-    detail:
-      "Use this route for active opportunities involving upgrades, generators, ATS panels, electrical rooms, MEP works, or authority-linked installation packages.",
-  },
-];
-
-export const engagementChecklist = [
-  "Share the project type, client, sector, and location if known.",
-  "Clarify whether the request is an early enquiry, a tender-stage discussion, or an active project requirement.",
-  "Include any drawings, electrical scope notes, or authority requirements available at this stage.",
-  "Note shutdown windows, continuity constraints, access limits, or live-site conditions early.",
-  "Add expected timelines, interfaces, and the main decision-makers if the package is already moving.",
-];
